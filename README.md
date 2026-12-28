@@ -9,6 +9,7 @@ Courses or personal experiments:
 - [Computational-Physics](https://github.com/AngeloMonteleone/Computational-Physics) Exercises for a course in Computational Physics (3rd year Bachelor)
 - [Solar-System](https://github.com/AngeloMonteleone/Solar-System): Simulation of the solar system as an N-body Newtonian simulation
 - [hackathon_lab](https://github.com/GiovanniLag/hackathon_lab): Experimental Physics hackathon. Developement of a detection mechanism for falling spheres in Glycerine (2nd year bachelor)
+  
 Theses and academic work:
 - [-MScThesis-PF_PFC_modeling](): Extensive implementation of Phase Field and Phase Field Crystal simulations. Developed for my MSc Thesis
 - [CRANE_plus_tools](): Data analysis tools used together with the CRANE code for my MSc Thesis
