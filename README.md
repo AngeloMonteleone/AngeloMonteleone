@@ -3,16 +3,16 @@ I am a MSc graduate in Theoretical Physics, with a focus on Quantum Field Theory
 
 ### Projects
 Courses or personal experiments:
-- [Ising-Model](https://github.com/AngeloMonteleone/Ising-Model): Simulation of the Ising Model using the Metropolis algorithm (2nd year Master)
-- [Numerical-Relativity_2025](https://github.com/AngeloMonteleone/Numerical-Relativity_2025): Exercises and notes for a course in Numerical Relativity (1st year Master)
-- [Wolfram-GR-exercises](): Personal study of the Wolfram Language, focused on General relativity computations.
-- [Computational-Physics](https://github.com/AngeloMonteleone/Computational-Physics) Exercises for a course in Computational Physics (3rd year Bachelor)
+- [Ising-Model](https://github.com/AngeloMonteleone/Ising-Model): Simulation of the Ising Model using the Metropolis algorithm, _2nd year Master_
+- [Numerical-Relativity_2025](https://github.com/AngeloMonteleone/Numerical-Relativity_2025): Exercises and notes for a course in Numerical Relativity, _1st year Master_
+- [Wolfram-GR-exercises](https://github.com/AngeloMonteleone/Wolfram-GR-exercises): Personal study of the Wolfram Language, focused on General relativity computations.
+- [Computational-Physics](https://github.com/AngeloMonteleone/Computational-Physics) Exercises for a course in Computational Physics, _3rd year Bachelor_
 - [Solar-System](https://github.com/AngeloMonteleone/Solar-System): Simulation of the solar system as an N-body Newtonian simulation
-- [hackathon_lab](https://github.com/GiovanniLag/hackathon_lab): Experimental Physics hackathon. Developement of a detection mechanism for falling spheres in Glycerine (2nd year bachelor)
+- [hackathon_lab](https://github.com/GiovanniLag/hackathon_lab): Experimental Physics hackathon. Developement of a detection mechanism for falling spheres in Glycerine, in collaboration with [GiovanniLag](https://github.com/GiovanniLag), _2nd year bachelor_
   
 Theses and academic work:
 - [-MScThesis-PF_PFC_modeling](): Extensive implementation of Phase Field and Phase Field Crystal simulations. Developed for my MSc Thesis
-- [CRANE_plus_tools](): Data analysis tools used together with the CRANE code for my MSc Thesis
+- [CRANE_plus_tools](): Data analysis tools used together with the [CRANE](https://github.com/dlanzo/CRANE) code for my MSc Thesis
 - [ML-evolution-modeling](https://github.com/AngeloMonteleone/ML-evolution-modeling): A summary of my BSc Thesis, linked to the work published in [1]
 
 ### International experiences and conferences
