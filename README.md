@@ -16,10 +16,10 @@ Theses and academic work:
 - [ML-evolution-modeling](https://github.com/AngeloMonteleone/ML-evolution-modeling): A summary of my BSc Thesis, linked to the work published in [1]
 
 ### International experiences and conferences
-- Mar 2025: CISF25, Italian Conference of Physics Students; Milan, 1 week
-- Jul 2025: MaNiTou Summer School on Gravitational Waves; Marseille, 1 week
-- Sep 2025 to Feb 2026: Erasmus at the University of the Balearic Islands, IFISC (Institute for Cross-Disciplinary Physics and Complex Systems); Palma, 5 months
-- May 2026 to Aug 2026: Erasmus Traineeship at TU Dresden, Institute of Scientific Computing; Dresden, 3 months
+- **Mar 2025**: CISF25, Italian Conference of Physics Students; Milan, 1 week
+- **Jul 2025**: MaNiTou Summer School on Gravitational Waves; Marseille, 1 week
+- **Sep 2025 to Feb 2026**: Erasmus at the University of the Balearic Islands, IFISC (Institute for Cross-Disciplinary Physics and Complex Systems); Palma, 5 months
+- **May 2026 to Aug 2026**: Erasmus Traineeship at TU Dresden, Institute of Scientific Computing; Dresden, 3 months
 
 ### Publications
 [1] A. Fantasia, D. Lanzoni, N. Di Eugenio, **A. Monteleone**, R. Bergamaschini, and F. Montalenti. “A parametrically-Conditioned Deep Learning Surrogate for Coherent Spinodal Decomposition”. In: Advanced Theory and Simulations 9 (2026)
