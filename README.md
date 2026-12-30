@@ -11,8 +11,8 @@ Courses or personal experiments:
 - [hackathon_lab](https://github.com/GiovanniLag/hackathon_lab): Experimental Physics hackathon. Developement of a detection mechanism for falling spheres in Glycerine, in collaboration with [GiovanniLag](https://github.com/GiovanniLag), _2nd year bachelor_
   
 Theses and academic work:
-- [-MScThesis-PF_PFC_modeling](): Extensive implementation of Phase Field and Phase Field Crystal simulations. Developed for my MSc Thesis
-- [CRANE_plus_tools](): Data analysis tools used together with the [CRANE](https://github.com/dlanzo/CRANE) code for my MSc Thesis
+- [PF_PFC_modeling](https://github.com/AngeloMonteleone/PF_PFC_modeling): Extensive implementation of Phase Field and Phase Field Crystal simulations. Developed for my MSc Thesis
+- [CRANE_plus_tools](https://github.com/AngeloMonteleone/CRANE_plus_tools): Data analysis tools used together with the [CRANE](https://github.com/dlanzo/CRANE) code for my MSc Thesis
 - [ML-evolution-modeling](https://github.com/AngeloMonteleone/ML-evolution-modeling): A summary of my BSc Thesis, linked to the work published in [1]
 
 ### International experiences and conferences
