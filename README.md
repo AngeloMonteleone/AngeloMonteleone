@@ -3,8 +3,10 @@ I am a MSc graduate in Theoretical Physics, with a focus on Quantum Field Theory
 
 ### Projects
 Courses or personal experiments:
-- [Ising-Model](https://github.com/AngeloMonteleone/Ising-Model): Simulation of the Ising Model using the Metropolis algorithm, _2nd year Master_
 - [Numerical-Relativity_2025](https://github.com/AngeloMonteleone/Numerical-Relativity_2025): Exercises and notes for a course in Numerical Relativity, _1st year Master_
+- [Simulation-methods](https://github.com/AngeloMonteleone/Simulation-methods): Exercises for a course on numerical methods, _2nd year Master_
+- [Ising-Model](https://github.com/AngeloMonteleone/Ising-Model): Simulation of the Ising Model using the Metropolis algorithm, _2nd year Master_
+- [DLCA_model](https://github.com/AngeloMonteleone/DLCA_model): Simulation of the DLCA model for reversible aggregation, _2nd year Master_
 - [Wolfram-GR-exercises](https://github.com/AngeloMonteleone/Wolfram-GR-exercises): Personal study of the Wolfram Language, focused on General relativity computations.
 - [Computational-Physics](https://github.com/AngeloMonteleone/Computational-Physics) Exercises for a course in Computational Physics, _3rd year Bachelor_
 - [Solar-System](https://github.com/AngeloMonteleone/Solar-System): Simulation of the solar system as an N-body Newtonian simulation
